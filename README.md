@@ -1,4 +1,4 @@
-# Quill
+# zaki-chan
 
 A tiny GPT language model written from scratch with numpy. No PyTorch, no TensorFlow: every layer, including its backward pass, is written by hand.
 
