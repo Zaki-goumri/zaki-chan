@@ -187,12 +187,12 @@ prompt = [stoi[c] for c in "واش"]
 
 On a CPU, numpy is slow. Colab gives a free NVIDIA T4 GPU, and `backend.py` uses it automatically through CuPy.
 
-1. Zip the project: `zip -r quill.zip *.py dataset`
+1. Zip the project: `zip -r zaki-chan.zip *.py dataset`
 2. In Colab: **Runtime -> Change runtime type -> T4 GPU**.
 3. Upload the zip, then:
    ```python
-   !unzip -o /content/quill.zip -d /content/quill
-   %cd /content/quill
+   !unzip -o /content/zaki-chan.zip -d /content/zaki-chan
+   %cd /content/zaki-chan
    !python train.py
    ```
    The first line should say `running on GPU`.
